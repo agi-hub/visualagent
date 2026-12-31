@@ -1,0 +1,16 @@
+# 屏幕截图与结果 (含真实屏幕内容, 不可公开)
+results/
+_*.png
+resultserr.log
+
+# 录制的操作轨迹
+out.json
+_t.json
+*.jsonl
+
+# 调试浏览器 profile (含浏览数据)
+edge_debug/
+
+# 临时/缓存
+__pycache__/
+*.pyc
